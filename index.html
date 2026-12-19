@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pranavi Kuppa | Student Portfolio</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #0f766e;
+      --accent-hover: #0d625b;
+      --accent-soft: #f0fdfa;
+      --border: #e2e8f0;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 3rem 1.5rem 2.25rem;
+    }
+
+    .container {
+      max-width: 880px;
+      margin: 0 auto;
+    }
+
+    h1 {
+      margin: 0 0 0.35rem;
+      font-size: 2.25rem;
+      letter-spacing: -0.02em;
+    }
+
+    .subtitle {
+      margin: 0 0 0.9rem;
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+
+    .bio {
+      margin: 0 0 1.25rem;
+      max-width: 72ch;
+      font-size: 1rem;
+      color: var(--text);
+    }
+
+    .header-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .contact {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem 1.25rem;
+      font-size: 0.95rem;
+    }
+
+    .contact a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .contact a:hover {
+      text-decoration: underline;
+    }
+
+    .btn-download {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      background: #94a3b8;
+      color: #f8fafc;
+      font-family: inherit;
+      font-size: 0.9rem;
+      font-weight: 600;
+      padding: 0.55rem 1rem;
+      border: none;
+      border-radius: 8px;
+      cursor: not-allowed;
+      opacity: 0.75;
+    }
+
+    main {
+      padding: 2rem 1.5rem 3.5rem;
+      display: grid;
+      gap: 1.5rem;
+    }
+
+    section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.5rem;
+    }
+
+    h2 {
+      margin: 0 0 1rem;
+      font-size: 1.15rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+    }
+
+    .meta {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      font-weight: 600;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-top: 0.75rem;
+    }
+
+    .tag {
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid #99f6e4;
+      border-radius: 999px;
+      padding: 0.25rem 0.7rem;
+      font-size: 0.875rem;
+      font-weight: 500;
+    }
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1rem;
+    }
+
+    .project-card {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.1rem;
+      background: var(--bg);
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+
+    .project-card h3 {
+      margin: 0;
+      font-size: 1.02rem;
+      color: var(--text);
+    }
+
+    .project-card p {
+      margin: 0;
+      font-size: 0.92rem;
+      color: var(--muted);
+      flex-grow: 1;
+    }
+
+    .project-link {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--accent);
+      text-decoration: none;
+      margin-top: 0.25rem;
+    }
+
+    .project-link:hover {
+      text-decoration: underline;
+    }
+
+    ul {
+      margin: 0.75rem 0 0;
+      padding-left: 1.25rem;
+    }
+
+    li {
+      margin-bottom: 0.45rem;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.875rem;
+      padding: 0 1.5rem 2.5rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>Pranavi Kuppa</h1>
+      <p class="subtitle">Junior • Millburn High School • Short Hills, NJ 07078</p>
+      <p class="bio">Hi, I’m Pranavi—a Millburn High School junior passionate about science, healthcare, and building practical skills in Python, Java, and web development. I’m active in HOSA, MHS Red Cross, and Future Physicians &amp; Nurses, and I volunteer with TechConnect to help local senior residents feel more confident with everyday technology.</p>
+      <div class="header-actions">
+        <div class="contact">
+          <a href="https://linkedin.com/in/pranavikuppa" target="_blank" rel="noopener noreferrer">linkedin.com/in/pranavikuppa</a>
+        </div>
+        <button class="btn-download" type="button" disabled aria-disabled="true" title="Resume download coming soon">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+            <polyline points="7 10 12 15 17 10"/>
+            <line x1="12" y1="15" x2="12" y2="3"/>
+          </svg>
+          Download Resume (Coming Soon)
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section aria-labelledby="edu-heading">
+      <h2 id="edu-heading">Education</h2>
+      <div class="meta">
+        <span>Millburn High School — Millburn, NJ</span>
+        <span>Junior (GPA: 4.19 / 5.0)</span>
+      </div>
+      <div class="tags" aria-label="AP and Honors Coursework">
+        <span class="tag">AP Biology</span>
+        <span class="tag">AP Chemistry</span>
+        <span class="tag">AP Computer Science</span>
+        <span class="tag">PreCalculus Honors</span>
+        <span class="tag">AP United States History</span>
+        <span class="tag">AP Language &amp; Comp</span>
+        <span class="tag">AP Spanish Language</span>
+      </div>
+      <ul>
+        <li><strong>TechConnect:</strong> Volunteer-based club where students develop simple tech lessons and teach them to residents at local senior homes.</li>
+        <li><strong>Additional Clubs &amp; Athletics:</strong> HOSA, MHS Red Cross, Future Physicians &amp; Nurses, JV Girls Tennis</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="projects-heading">
+      <h2 id="projects-heading">Projects</h2>
+      <div class="projects-grid">
+        <article class="project-card">
+          <h3>TechConnect Senior Lesson Guides</h3>
+          <p>Step-by-step instructional materials created for local senior home residents covering everyday smartphone, email, and digital safety skills.</p>
+          <a class="project-link" href="#projects-heading">Add link to slides / PDF &rarr;</a>
+        </article>
+        <article class="project-card">
+          <h3>Personal Portfolio Website</h3>
+          <p>Responsive static site built from scratch with semantic HTML, CSS Grid, and Git version control, hosted via Google Sites.</p>
+          <a class="project-link" href="https://github.com/" target="_blank" rel="noopener noreferrer">View on GitHub &rarr;</a>
+        </article>
+      </div>
+    </section>
+
+    <section aria-labelledby="skills-heading">
+      <h2 id="skills-heading">Lab &amp; Technical Skills</h2>
+      <ul>
+        <li><strong>Certifications:</strong> Certified Adult CPR/AED — American Red Cross</li>
+        <li><strong>Programming &amp; Tools:</strong> Python, Java, HTML/CSS, Git</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="research-heading">
+      <h2 id="research-heading">Research &amp; Science Activities</h2>
+      <ul>
+        <li><strong>AP Biology &amp; AP Chemistry Laboratory Work:</strong> Conduct inquiry-based experiments, analyze experimental data, and document methodology and results in formal lab reports.</li>
+        <li><strong>Future Healthcare Exploration:</strong> Active participant in HOSA, Future Physicians &amp; Nurses, and MHS Red Cross, paired with American Red Cross Adult CPR/AED certification.</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="honors-heading">
+      <h2 id="honors-heading">Honors &amp; Awards</h2>
+      <ul>
+        <li>Member of Sociedad Honoraria Hispánica</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">Pranavi Kuppa &copy; 2026</div>
+  </footer>
+</body>
+</html>
